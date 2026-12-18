@@ -4,6 +4,8 @@
 
 **Ollama with native support for CMF models.**
 
+[![cortiq-core downloads](https://img.shields.io/crates/d/cortiq-core?label=cortiq-core%20downloads&color=2ea44f&logo=rust)](https://crates.io/crates/cortiq-core)
+[![Model downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Finfosave2007%2Fcmf%2Fbadges%2Fmodel-downloads.json)](https://huggingface.co/infosave)
 [![Release](https://img.shields.io/github/v/release/infosave2007/ollamacmf?label=release)](https://github.com/infosave2007/ollamacmf/releases/latest)
 [![Build](https://github.com/infosave2007/ollamacmf/actions/workflows/release-ollamacmf.yml/badge.svg)](https://github.com/infosave2007/ollamacmf/actions/workflows/release-ollamacmf.yml)
 [![CMF models](https://img.shields.io/badge/CMF%20models-Hugging%20Face-ffd21e?logo=huggingface)](https://huggingface.co/infosave)
